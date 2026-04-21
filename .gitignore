@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+tracker.db
+report.html
+.env
